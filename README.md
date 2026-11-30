@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./risograph-poster.svg" alt="Adeyemo Favour — I build LLM agents and the Python backends behind them, then test whether they behave." width="100%" />
+  <img src="./about-banner.gif" alt="Adeyemo Favour — I build LLM agents and the Python backends behind them, then test whether they behave." width="100%" />
 </p>
 
 <p align="center">
