@@ -1,12 +1,18 @@
-# Adeyemo Favour
+<p align="center">
+  <img src="./risograph-poster.svg" alt="Adeyemo Favour — I build LLM agents and the Python backends behind them, then test whether they behave." width="100%" />
+</p>
 
-**I build LLM agents and the Python backends behind them, then test whether they behave.**
-Lately that also means fixing performance and reliability problems in other people's open-source projects: a Rust database, a Lightning Network fuzzer, and agent tooling.
+<p align="center">
+  <a href="https://adeyemo-favour.netlify.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/adeyemo-favour-6b7641275">LinkedIn</a> ·
+  <a href="https://x.com/bear_stack_dev">X</a> ·
+  <a href="mailto:adeyemokunle248@gmail.com">Email</a>
+</p>
 
-[Portfolio](https://adeyemo-favour.netlify.app/) · [LinkedIn](https://linkedin.com/in/adeyemo-favour-6b7641275) · [X](https://x.com/bear_stack_dev) · [Email](mailto:adeyemokunle248@gmail.com)
-
-![Merged PRs](https://img.shields.io/badge/merged_PRs-12-22C55E?style=flat-square)
-![Projects](https://img.shields.io/badge/upstream_projects-9-0D1117?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/merged_PRs-12-22C55E?style=flat-square" alt="12 merged PRs" />
+  <img src="https://img.shields.io/badge/upstream_projects-9-0D1117?style=flat-square" alt="9 upstream projects" />
+</p>
 
 <p align="center">
   <img src="./conquest-oliver.gif" width="360" alt="Conquest Oliver animation" />
@@ -72,7 +78,7 @@ Lately that also means fixing performance and reliability problems in other peop
 
 ---
 
-*Open to mentorship and internship programs.*
+*Open to mentorship and internship programs in 2027.*
 
 <p align="center">
   <img src="https://count.getloli.com/@:BLVCK-MAMBA-6?theme=rule34" alt="Anime girls counter" />
