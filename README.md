@@ -63,7 +63,6 @@
 
 ## Now
 
-- **AI Engineer, Octave**: LLM agents and FastAPI services
 - **Technical Lead, AISOC**: workshops, community initiatives, knowledge transfer
 - **B.Sc. Computer Science, University of Ibadan**: graduating 2027
 - Open-source contributor (see above)
@@ -71,6 +70,8 @@
 ## Before
 
 - **AI Engineer, Gesture AI**: computer vision and edge-model optimization (nail segmentation)
+- **AI Engineer, Octave**: LLM agents and FastAPI services
+
 
 ## Stack
 
