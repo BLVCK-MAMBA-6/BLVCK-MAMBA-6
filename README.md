@@ -71,7 +71,7 @@
 ## Before
 
 - **AI Engineer, Gesture AI**: computer vision and edge-model optimization (nail segmentation)
-- 
+
 ## Stack
 
 **Python** · **PyTorch** · **FastAPI** · **LangChain / LangGraph** · **MCP** · **Rust (learning in public)** · **PostgreSQL / Supabase** · **Docker / Kubernetes**
