@@ -63,6 +63,7 @@
 
 ## Now
 
+- **AI Engineer, Octave**: LLM agents and FastAPI services
 - **Technical Lead, AISOC**: workshops, community initiatives, knowledge transfer
 - **B.Sc. Computer Science, University of Ibadan**: graduating 2027
 - Open-source contributor (see above)
@@ -70,15 +71,14 @@
 ## Before
 
 - **AI Engineer, Gesture AI**: computer vision and edge-model optimization (nail segmentation)
-- **AI Engineer, Octave**: LLM agents and FastAPI services
-
+- 
 ## Stack
 
 **Python** · **PyTorch** · **FastAPI** · **LangChain / LangGraph** · **MCP** · **Rust (learning in public)** · **PostgreSQL / Supabase** · **Docker / Kubernetes**
 
 ---
 
-*Open to mentorship and internship programs in 2027.*
+*Open to mentorship and internship programs.*
 
 <p align="center">
   <img src="https://count.getloli.com/@:BLVCK-MAMBA-6?theme=rule34" alt="Anime girls counter" />
