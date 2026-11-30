@@ -72,7 +72,7 @@ Lately that also means fixing performance and reliability problems in other peop
 
 ---
 
-*Open to mentorship and internship programs in 2027.*
+*Open to mentorship and internship programs.*
 
 <p align="center">
   <img src="https://count.getloli.com/@:BLVCK-MAMBA-6?theme=rule34" alt="Anime girls counter" />
