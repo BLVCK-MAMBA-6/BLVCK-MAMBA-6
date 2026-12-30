@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/merged_PRs-12-22C55E?style=flat-square" alt="12 merged PRs" />
-  <img src="https://img.shields.io/badge/upstream_projects-9-0D1117?style=flat-square" alt="9 upstream projects" />
+  <img src="https://img.shields.io/badge/merged_PRs-12-22C55E?style=flat-square" alt="18 merged PRs" />
+  <img src="https://img.shields.io/badge/upstream_projects-9-0D1117?style=flat-square" alt="12 upstream projects" />
 </p>
 
 <p align="center">
@@ -22,28 +22,31 @@
 
 ## Open source
 
-12 merged pull requests across 9 projects.
+18 merged pull requests across 12 projects.
 
 ### Systems, performance and testing
 
 | Project | What I did | PRs |
 |---|---|---|
 | [**kividb**](https://github.com/kividbio/kividb) <br> Redis/Valkey alternative in Rust | Cut memory use for BullMQ-style workloads. Lazy allocation saved 51.2 MB across 200k jobs, and a chunk-slab allocator saved another 11.2 MB across 200k hashes. Added regression tests and a permanent memory benchmark. | [#1002](https://github.com/kividbio/kividb/pull/1002) · [#1007](https://github.com/kividbio/kividb/pull/1007) · [#1067](https://github.com/kividbio/kividb/pull/1067) |
-| [**WebAssembly spec**](https://github.com/WebAssembly/spec) <br> The official WebAssembly specification | Wrote a sanity-check suite that tests the spec's numeric conversion rules across every Wasm version (1.0, 2.0, 3.0, latest): 768 cases, plus a CI step. The maintainer asked for the all-versions coverage and approved it. | [#2358](https://github.com/WebAssembly/spec/pull/2358) |
-| [**smite**](https://github.com/lnfuzz/smite) <br> Snapshot fuzzer for Lightning Network nodes | Built coverage-guided truncation so the fuzzer can shrink test programs while keeping coverage. The maintainer validated it on LDK fuzzing. | [#317](https://github.com/lnfuzz/smite/pull/317) |
+| [**WebAssembly spec**](https://github.com/WebAssembly/spec) <br> The official WebAssembly specification | Wrote a sanity-check suite that tests the spec's numeric conversion rules across every Wasm version (1.0, 2.0, 3.0, latest): 768 cases, plus a CI step. The maintainer asked for the all-versions coverage and approved it. A follow-up fixed test-runner failure handling and restored a skipped test file. | [#2358](https://github.com/WebAssembly/spec/pull/2358) · [#2365](https://github.com/WebAssembly/spec/pull/2365) |
+| [**smite**](https://github.com/lnfuzz/smite) <br> Snapshot fuzzer for Lightning Network nodes | Built coverage-guided truncation so the fuzzer can shrink test programs while keeping coverage; the maintainer validated it on LDK fuzzing. Later fixed the channel-announcement generator, which emitted node keys in an order targets reject early. | [#317](https://github.com/lnfuzz/smite/pull/317) · [#326](https://github.com/lnfuzz/smite/pull/326) |
 
 ### AI and agents
 
 | Project | What I did | PRs |
 |---|---|---|
-| [**ianvs**](https://github.com/kubeedge/ianvs) <br> KubeEdge's AI benchmarking framework | Got the broken LLM-agent benchmark running again: fixed dataset loading, added a small dataset, and documented a reproducible CPU/GPU setup. | [#1015](https://github.com/kubeedge/ianvs/pull/1015) |
+| [**ianvs**](https://github.com/kubeedge/ianvs) <br> KubeEdge's AI benchmarking framework | Got the broken LLM-agent benchmark running again (dataset loading, a small dataset, reproducible CPU/GPU setup). Then restored the LLM compression benchmark end to end: quantized-model loading, throughput, latency and memory reporting, verified on three models. Built on fixtures from an earlier contributor's PR, credited as co-author. | [#1015](https://github.com/kubeedge/ianvs/pull/1015) · [#1036](https://github.com/kubeedge/ianvs/pull/1036) |
 | [**langroid**](https://github.com/langroid/langroid) <br> Multi-agent LLM framework | Added a FastEmbed sparse-embedding backend for Qdrant, scoped down at the maintainer's request. | [#1257](https://github.com/langroid/langroid/pull/1257) |
 | [**code-graph-rag**](https://github.com/vitali87/code-graph-rag) <br> RAG over codebases using knowledge graphs | Fixed an orchestrator prompt that hard-coded "Memgraph" no matter which backend was in use. Documented the capture setting MCP flow tools need. | [#1849](https://github.com/vitali87/code-graph-rag/pull/1849) · [#2983](https://github.com/vitali87/code-graph-rag/pull/2983) |
+| [**SkillBot**](https://github.com/AOSSIE-Org/SkillBot) <br> Discord assistant that answers developer questions | Fixed conversation context so the LLM sees the most recent thread messages instead of the oldest. Added offline regression tests. | [#75](https://github.com/AOSSIE-Org/SkillBot/pull/75) |
+| [**transcription_engine**](https://github.com/genesis-kb/transcription_engine) <br> Audio and video transcription for Bitcoin content | Stopped malformed model output from being saved as a completed transcript. Bad output now triggers the existing retries, and exhausted retries skip the database write. Added regression tests. | [#81](https://github.com/genesis-kb/transcription_engine/pull/81) |
 
-### Docs and developer experience
+### Docs and developer tooling
 
 | Project | What I did | PRs |
 |---|---|---|
+| [**webkit-container-sdk**](https://github.com/Igalia/webkit-container-sdk) <br> Igalia's WebKit development containers | Fixed the container updater recreating containers with an unpublished image version instead of the one it had actually pulled. It now aborts on failure instead of reporting success. | [#296](https://github.com/Igalia/webkit-container-sdk/pull/296) |
 | [**krux**](https://github.com/selfcustody/krux) <br> Bitcoin signing-device firmware | Rewrote the installer guide for v0.0.24: offline flashing, microSD updates, fresh screenshots. | [#970](https://github.com/selfcustody/krux/pull/970) |
 | [**meshery**](https://github.com/meshery/meshery) <br> Cloud native manager | Documented importing Kustomize packages. | [#22317](https://github.com/meshery/meshery/pull/22317) |
 | [**pytorch-forecasting**](https://github.com/sktime/pytorch-forecasting) <br> Time series forecasting | Switched the recommended developer setup from conda to uv/venv. | [#2365](https://github.com/sktime/pytorch-forecasting/pull/2365) |
@@ -58,7 +61,6 @@
 | [**issr-foa-pipeline**](https://github.com/jotman/issr-foa-pipeline) | Turns Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags. No LLM, runs locally. | 121 tests, CI on Ubuntu and Windows, offline benchmark. |
 | [**sandboxed-tool-executor**](https://github.com/jotman/sandboxed-tool-executor) | Runs untrusted AI-generated code in an isolated runtime: cgroup limits, network air-gap, hard timeouts. | 7 layers of runtime isolation. |
 | [**tiny-inference-server**](https://github.com/jotman/tiny-inference-server) | LLM serving from scratch: KV caching, batching, speculative decoding, FastAPI. | ~3x faster generation with KV caching. |
-
 ---
 
 ## Now
