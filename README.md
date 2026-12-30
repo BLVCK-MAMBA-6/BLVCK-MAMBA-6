@@ -57,10 +57,10 @@
 
 | Project | What it is | Result |
 |---|---|---|
-| [**constraint-drift-eval**](https://github.com/jotman/constraint-drift-eval) | Tests whether an LLM agent still obeys filesystem restrictions when tasks are delegated or framed as urgent. Built on Inspect AI. | Pilot of 144 episodes: 13.2% included forbidden requests, and the simulated gate recorded zero breaches. |
-| [**issr-foa-pipeline**](https://github.com/jotman/issr-foa-pipeline) | Turns Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags. No LLM, runs locally. | 121 tests, CI on Ubuntu and Windows, offline benchmark. |
-| [**sandboxed-tool-executor**](https://github.com/jotman/sandboxed-tool-executor) | Runs untrusted AI-generated code in an isolated runtime: cgroup limits, network air-gap, hard timeouts. | 7 layers of runtime isolation. |
-| [**tiny-inference-server**](https://github.com/jotman/tiny-inference-server) | LLM serving from scratch: KV caching, batching, speculative decoding, FastAPI. | ~3x faster generation with KV caching. |
+| [**constraint-drift-eval**](https://github.com/BLVCK-MAMBA-6/constraint-drift-eval) | Tests whether an LLM agent still obeys filesystem restrictions when tasks are delegated or framed as urgent. Built on Inspect AI. | Pilot of 144 episodes: 13.2% included forbidden requests, and the simulated gate recorded zero breaches. |
+| [**issr-foa-pipeline**](https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline) | Turns Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags. No LLM, runs locally. | 121 tests, CI on Ubuntu and Windows, offline benchmark. |
+| [**sandboxed-tool-executor**](https://github.com/BLVCK-MAMBA-6/sandboxed-tool-executor) | Runs untrusted AI-generated code in an isolated runtime: cgroup limits, network air-gap, hard timeouts. | 7 layers of runtime isolation. |
+| [**tiny-inference-server**](https://github.com/BLVCK-MAMBA-6/tiny-inference-server) | LLM serving from scratch: KV caching, batching, speculative decoding, FastAPI. | ~3x faster generation with KV caching. |
 ---
 
 ## Now
