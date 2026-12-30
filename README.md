@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/merged_PRs-12-22C55E?style=flat-square" alt="18 merged PRs" />
-  <img src="https://img.shields.io/badge/upstream_projects-9-0D1117?style=flat-square" alt="12 upstream projects" />
+  <img src="https://img.shields.io/badge/merged_PRs-18-22C55E?style=flat-square" alt="18 merged PRs" />
+  <img src="https://img.shields.io/badge/upstream_projects-12-0D1117?style=flat-square" alt="12 upstream projects" />
 </p>
 
 <p align="center">
