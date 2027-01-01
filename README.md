@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/merged_PRs-18-22C55E?style=flat-square" alt="18 merged PRs" />
-  <img src="https://img.shields.io/badge/upstream_projects-12-0D1117?style=flat-square" alt="12 upstream projects" />
+  <img src="https://img.shields.io/badge/merged_PRs-21-22C55E?style=flat-square" alt="21 merged PRs" />
+  <img src="https://img.shields.io/badge/upstream_projects-14-0D1117?style=flat-square" alt="14 upstream projects" />
 </p>
 
 <p align="center">
@@ -22,15 +22,17 @@
 
 ## Open source
 
-18 merged pull requests across 12 projects.
+21 merged pull requests across 14 projects.
 
-### Systems, performance and testing
+### Systems, correctness and testing
 
 | Project | What I did | PRs |
 |---|---|---|
 | [**kividb**](https://github.com/kividbio/kividb) <br> Redis/Valkey alternative in Rust | Cut memory use for BullMQ-style workloads. Lazy allocation saved 51.2 MB across 200k jobs, and a chunk-slab allocator saved another 11.2 MB across 200k hashes. Added regression tests and a permanent memory benchmark. | [#1002](https://github.com/kividbio/kividb/pull/1002) · [#1007](https://github.com/kividbio/kividb/pull/1007) · [#1067](https://github.com/kividbio/kividb/pull/1067) |
 | [**WebAssembly spec**](https://github.com/WebAssembly/spec) <br> The official WebAssembly specification | Wrote a sanity-check suite that tests the spec's numeric conversion rules across every Wasm version (1.0, 2.0, 3.0, latest): 768 cases, plus a CI step. The maintainer asked for the all-versions coverage and approved it. A follow-up fixed test-runner failure handling and restored a skipped test file. | [#2358](https://github.com/WebAssembly/spec/pull/2358) · [#2365](https://github.com/WebAssembly/spec/pull/2365) |
 | [**smite**](https://github.com/lnfuzz/smite) <br> Snapshot fuzzer for Lightning Network nodes | Built coverage-guided truncation so the fuzzer can shrink test programs while keeping coverage; the maintainer validated it on LDK fuzzing. Later fixed the channel-announcement generator, which emitted node keys in an order targets reject early. | [#317](https://github.com/lnfuzz/smite/pull/317) · [#326](https://github.com/lnfuzz/smite/pull/326) |
+| [**next_gen_prototype**](https://github.com/open-rmf/next_gen_prototype) <br> Open-RMF's next-generation robot planning prototype (Rust, ROS 2) | Merged duplicated planning and execution registry code into one shared Rust crate, with shared plan reconstruction and active-plan lookup. Planning and execution stay separate registries. Registry tests pass in CI. | [#115](https://github.com/open-rmf/next_gen_prototype/pull/115) |
+| [**visdom**](https://github.com/fossasia/visdom) <br> FOSSASIA's ML experiment visualization tool | Fixed silent integer overflow in `quiver()` when custom grids are combined with integer displacements. Added overflow-safe arithmetic for signed, unsigned and mixed integer inputs, plus regression tests for boundaries, cancellation and masks. | [#2173](https://github.com/fossasia/visdom/pull/2173) |
 
 ### AI and agents
 
@@ -48,7 +50,7 @@
 |---|---|---|
 | [**webkit-container-sdk**](https://github.com/Igalia/webkit-container-sdk) <br> Igalia's WebKit development containers | Fixed the container updater recreating containers with an unpublished image version instead of the one it had actually pulled. It now aborts on failure instead of reporting success. | [#296](https://github.com/Igalia/webkit-container-sdk/pull/296) |
 | [**krux**](https://github.com/selfcustody/krux) <br> Bitcoin signing-device firmware | Rewrote the installer guide for v0.0.24: offline flashing, microSD updates, fresh screenshots. | [#970](https://github.com/selfcustody/krux/pull/970) |
-| [**meshery**](https://github.com/meshery/meshery) <br> Cloud native manager | Documented importing Kustomize packages. | [#22317](https://github.com/meshery/meshery/pull/22317) |
+| [**meshery**](https://github.com/meshery/meshery) <br> Cloud native manager | Documented importing Kustomize packages. Added an architecture page on Meshery's NATS-based events and notifications. | [#22317](https://github.com/meshery/meshery/pull/22317) · [#22439](https://github.com/meshery/meshery/pull/22439) |
 | [**pytorch-forecasting**](https://github.com/sktime/pytorch-forecasting) <br> Time series forecasting | Switched the recommended developer setup from conda to uv/venv. | [#2365](https://github.com/sktime/pytorch-forecasting/pull/2365) |
 
 ---
@@ -61,6 +63,7 @@
 | [**issr-foa-pipeline**](https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline) | Turns Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags. No LLM, runs locally. | 121 tests, CI on Ubuntu and Windows, offline benchmark. |
 | [**sandboxed-tool-executor**](https://github.com/BLVCK-MAMBA-6/sandboxed-tool-executor) | Runs untrusted AI-generated code in an isolated runtime: cgroup limits, network air-gap, hard timeouts. | 7 layers of runtime isolation. |
 | [**tiny-inference-server**](https://github.com/BLVCK-MAMBA-6/tiny-inference-server) | LLM serving from scratch: KV caching, batching, speculative decoding, FastAPI. | ~3x faster generation with KV caching. |
+
 ---
 
 ## Now
@@ -73,7 +76,6 @@
 
 - **AI Engineer, Gesture AI**: computer vision and edge-model optimization (nail segmentation)
 - **AI Engineer, Octave**: LLM agents and FastAPI services
-
 
 ## Stack
 
