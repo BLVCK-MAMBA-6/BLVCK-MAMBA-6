@@ -62,7 +62,7 @@
 | [**constraint-drift-eval**](https://github.com/BLVCK-MAMBA-6/constraint-drift-eval) | Tests whether an LLM agent still obeys filesystem restrictions when tasks are delegated or framed as urgent. Built on Inspect AI. | Pilot of 144 episodes: 13.2% included forbidden requests, and the simulated gate recorded zero breaches. |
 | [**issr-foa-pipeline**](https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline) | Turns Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags. No LLM, runs locally. | 121 tests, CI on Ubuntu and Windows, offline benchmark. |
 | [**sandboxed-tool-executor**](https://github.com/BLVCK-MAMBA-6/sandboxed-tool-executor) | Runs untrusted AI-generated code in an isolated runtime: cgroup limits, network air-gap, hard timeouts. | 7 layers of runtime isolation. |
-| [**tiny-inference-server**](https://github.com/BLVCK-MAMBA-6/tiny-inference-server) | LLM serving from scratch: KV caching, batching, speculative decoding, FastAPI. | ~3x faster generation with KV caching. |
+| [**mini-fleet**](https://github.com/BLVCK-MAMBA-6/mini-fleet) | ROS 2 multi-robot fleet simulation: 3 independent robots, intelligent dispatch, cooperative waypoint scheduling, collision-aware traffic coordination, and live web dashboard. | Successfully coordinated 3 robots executing concurrent deliveries with automatic yielding and shared corridor scheduling. |
 
 ---
 
